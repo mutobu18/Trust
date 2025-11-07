@@ -1,0 +1,84 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('Images/wifi.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+
+.signup-box {
+  background: rgba(0, 0, 50, 0.7);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+}
+
+
+.signup-box h2 {
+  color: #ff4d4d;
+  margin-bottom: 10px;
+}
+
+.signup-box p {
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+
+.signup-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: black;
+}
+
+
+.signup-box button {
+  width: 100%;
+  background-color: red;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.signup-box button:hover {
+  background-color: blue;
+}
+
+
+.login-text {
+  margin-top: 15px;
+  color: #ccc;
+}
+
+.login-text a {
+  color: #ff4d4d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}

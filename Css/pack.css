@@ -1,0 +1,73 @@
+.packages {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.package {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  margin: 15px;
+  border-radius: 10px;
+  width: 200px;
+  height: 100px;
+  text-align: center;
+  border: 2px solid #ff4d4d;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('../Images/welcome.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  min-height: 100vh;
+  
+}
+
+header {
+  background-color: rgba(0, 0, 50, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+.logo {
+  width: 60px;
+  height: auto;
+  border-radius: 25%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+  background-color: red;
+  color: white;
+}
+
+.content {
+  padding: 80px 40px;
+  background-color: rgba(0, 0, 50, 0.82);
+  margin: 60px auto;
+  max-width: 900px;
+  border-radius: 10px;
+}
+
+h1 {
+  color: #ff4d4d;
+}
